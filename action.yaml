@@ -1,0 +1,19 @@
+name: Custom Action
+
+description: Greet someone
+
+inputs:
+  who-to-greet:
+  description: Who to greet
+  required: true
+  default: Hello
+
+outputs:
+  time:
+    description: The time the greeting was made
+    value: ${{ steps.greet.outputs.time }}
+
+runs:
+  using: node20
+  main: dist/index.js
+    
